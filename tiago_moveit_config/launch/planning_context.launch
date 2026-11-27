@@ -15,7 +15,8 @@
   <arg name="ft_sensor"  default="schunk-ft"/>
   <arg name="laser_model"  default="sick-571"/>
   <arg name="camera_model"  default="orbbec-astra"/>
-  <arg name="file_suffix" value="$(eval ('no-arm' if not arm else end_effector+ ('' if not ft_sensor else '_'+ft_sensor)))"/>
+  <arg name="enable_play_envelope"  default="false"/>
+  <arg name="file_suffix" value="$(eval ('envelope_' if enable_play_envelope and arm else '') + ('no-arm' if not arm else end_effector + ('' if not ft_sensor else '_' + ft_sensor)))"/>
 
   <!-- Load universal robot description format (URDF) -->
   <group if="$(arg load_robot_description)">
