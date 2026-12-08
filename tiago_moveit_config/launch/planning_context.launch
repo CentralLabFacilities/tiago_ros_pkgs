@@ -9,7 +9,7 @@
 
   <!-- Selector for tiago type -->
   <arg name="multi"  value=""/>
-  <arg name="planner" default="kdl" />
+  <arg name="planner" default="kdl_cached" />
   <arg name="arm"  default="True"/>
   <arg name="end_effector"  default="pal-gripper"/>
   <arg name="ft_sensor"  default="schunk-ft"/>
